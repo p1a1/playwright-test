@@ -9,7 +9,7 @@
 Hi, I am Pavana.
 
 This is a **real-time automation testing project** built using Playwright for an **E-commerce application (SauceDemo)**.
-The framework is designed using **industry best practices** like Page Object Model (POM), reusable utilities, and scalable structure.
+The framework is designed using  like Page Object Model (POM), reusable utilities, and scalable structure.
 
 🔗 Application Under Test: https://www.saucedemo.com/
 
@@ -175,3 +175,18 @@ npx playwright test --headed
 ## ⭐ Thank You
 
 Thanks for checking out my project!
+
+
+## 📄 Test Scenarios Covered
+
+### ✅ Login Test
+- Valid login
+- Invalid login
+
+### ✅ Add to Cart
+- Add single product
+- Add multiple products
+
+### ✅ Checkout Flow
+- Enter user details
+- Complete purchase
